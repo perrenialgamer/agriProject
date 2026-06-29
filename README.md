@@ -3,7 +3,9 @@
 AgriConnect is a **full-stack (MERN) e-farmer assistance web platform** that gives farmers a single, low-bandwidth dashboard for real-time agricultural data — weather, live crop market prices, and expert-backed farming practices — to support faster, data-driven decisions.
 
 🔗 **Live demo:** [agri-connect-by-nikhil.netlify.app](https://agri-connect-by-nikhil.netlify.app/)
-<img width="1492" height="878" alt="image" src="https://github.com/user-attachments/assets/b3a1ad3a-4204-41f7-b354-f78dade5f90b" />
+<p align="center">
+  <img width="800" alt="AgriConnect landing page" src="https://github.com/user-attachments/assets/b3a1ad3a-4204-41f7-b354-f78dade5f90b" />
+</p>
 
 
 ---
